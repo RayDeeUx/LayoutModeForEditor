@@ -321,5 +321,6 @@ class $modify(MyEditorUI, EditorUI) {
 		fullyCommitted->setScale(.5f);
 		fullyCommitted->setID("layout-mode-fully-committed"_spr);
 		fullyCommitted->setPosition({popup->m_mainLayer->getContentWidth() / 2, 1.f});
+		fullyCommitted->runAction(CCRepeatForever::create(CCSequence::create(CCScaleTo::create(1.f, 1.f), CCScaleTo::create(.5f, 1.f), nullptr)));
 	}
 };
