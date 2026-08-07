@@ -1,5 +1,5 @@
 {
-	"geode": "5.7.1",
+	"geode": "5.8.1",
 	"gd": {
 		"win": "2.2081",
 		"mac": "2.2081",
@@ -8,7 +8,7 @@
 	},
 	"id": "raydeeux.layoutmodeforeditor",
 	"name": "LayoutModeForEditor",
-	"version": "v1.0.0",
+	"version": "v1.0.3",
 	"developer": "RayDeeUx",
 	"description": "Turn any level into a layout.",
 	"settings": {
