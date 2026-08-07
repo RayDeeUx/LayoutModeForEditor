@@ -1,6 +1,7 @@
 # LayoutModeForEditor Changelog
 ## v1.0.3
 - Reclaim the mod, now that Codeberg can compile mods properly now.
+- Added Node IDs dependency that was mysteriously removed.
 - Redid the mod logo.
 ## v1.0.1 and v1.0.2
 - Made the mod logo uglier.
