@@ -136,7 +136,7 @@ class $modify(MyEditorUI, EditorUI) {
 		label->setScale(.375f);
 		label->setAlignment(kCCTextAlignmentCenter);
 
-		CCMenuItemSpriteExtra* trashButton = EditorUI::getSpriteButton("edit_delBtn_001.png", menu_selector(MyEditorUI::onDeleteDeco), menu, .9f, 4, {0.f, 0.f});
+		CCMenuItemSpriteExtra* trashButton = EditorUI::getSpriteButton("edit_delBtn_001.png", menu_selector(MyEditorUI::onDeleteDeco), menu, .9f, 4, {0.f, 0.f}, 0.f);
 		trashButton->setTag(20260524);
 		trashButton->setID("delete-deco-button"_spr);
 		trashButton->addChildAtPosition(label, Anchor::Center);
