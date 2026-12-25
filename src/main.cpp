@@ -190,6 +190,8 @@ class $modify(MyEditorUI, EditorUI) {
 		const bool hasNoParticles = Mod::get()->getSettingValue<bool>("hasNoParticles");
 		const bool hasNoAudioScale = Mod::get()->getSettingValue<bool>("hasNoAudioScale");
 
+		const bool noTouch = Mod::get()->getSettingValue<bool>("noTouch");
+
 		const std::string& decoDeletionMode = geode::utils::string::toLower(Mod::get()->getSettingValue<std::string>("decoration"));
 		const bool hideAllInsteadDecoDeletionMode = decoDeletionMode == "hide all instead";
 		const bool aggressiveDecoDeletionMode = decoDeletionMode == "aggressive";
@@ -197,6 +199,11 @@ class $modify(MyEditorUI, EditorUI) {
 		CCArray* objectsToDelete = CCArray::create();
 		for (GameObject* obj : allObjects) {
 			if (!obj) continue;
+
+			if (noTouch && obj->m_isNoTouch) {
+				objectsToDelete->addObject(obj);
+				continue;
+			}
 
 			const GameObjectType t = obj->m_objectType;
 			const int i = obj->m_objectID;

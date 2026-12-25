@@ -1,5 +1,5 @@
 # LayoutModeForEditor
-Turn any level into a layout.
+Turn any level into a layout using the level editor.
 
 Based on abandonware by willida621/radik569, who has deleted their GitHub account.
 
